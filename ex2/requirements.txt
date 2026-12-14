@@ -1,0 +1,8 @@
+# Use the existing compatible PyTorch/torchvision environment.
+# CLIP source and tokenizer vocabulary are bundled in ex2/clip.
+ftfy==6.1.1
+regex
+tqdm
+numpy
+Pillow
+openpyxl>=3.1,<4

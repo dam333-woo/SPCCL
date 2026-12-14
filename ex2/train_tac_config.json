@@ -1,0 +1,33 @@
+{
+  "shared": {
+    "data_root": "./data",
+    "device": 0,
+    "seed": 222,
+    "batch_size": 64,
+    "val_batch_size": 128,
+    "num_workers": 0,
+    "backbone": "ViT-B/32",
+    "PREC": "fp32",
+    "TEXT_CTX_INIT": "a photo of a",
+    "PROMPT_DEPTH": 12,
+    "INDEPENDENT_N_CTX": 4,
+    "memory_prompt_clusters": 4,
+    "proto_prompt_count": 8,
+    "triplet_margin": 0.4,
+    "cls_weight": 0.5,
+    "KL_weight": 0,
+    "TEMPERATURE": 0.07,
+    "photo_queue_size": 128,
+    "photo_queue_warmup_epochs": 0,
+    "cds_negative_mass": 0.2,
+    "weight_decay": 0.0005,
+    "proto_prompt_mode": "attention_layer",
+    "proto_attention_heads": 8
+  },
+  "datasets": {
+    "tuberlin_random_1": {
+      "lr": 5e-05,
+      "epochs": 20
+    }
+  }
+}
